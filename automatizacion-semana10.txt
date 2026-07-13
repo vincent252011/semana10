@@ -1,0 +1,11 @@
+Flujo simple de automatización con n8n y Telegram
+
+¿Qué evento activa el flujo?
+Cuando un ciudadano registra un nuevo reporte o incidencia en el sistema.
+
+¿Qué mensaje se enviaría a Telegram?
+Mensaje: "Nuevo reporte recibido. Hay una nueva incidencia registrada. Ingresa al sistema para revisarla y darle seguimiento."
+
+¿Qué información no debería enviarse por seguridad?
+No se deben enviar nombres completos, números de identificación, direcciones, teléfonos, correos electrónicos, contraseñas, fotografías con información personal ni ningún otro dato sensible. Solo se debe notificar que existe un nuevo reporte y que debe revisarse desde el sistema
+

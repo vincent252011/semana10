@@ -1,0 +1,7 @@
+Historias de usuario priorizadas
+
+1. Como ciudadano quiero registrar una incidencia con una descripción y evidencia fotográfica para dejar constancia del problema y facilitar su seguimiento
+2. Como coordinador de la veeduría quiero recibir una alerta en Telegram cuando se registre un nuevo reporte para atenderlo oportunamente
+3. Como miembro del equipo quiero consultar el listado de reportes con su estado para hacer seguimiento a cada caso
+4. Como ciudadano quiero conocer el estado de mi reporte para saber si ya fue revisado o se encuentra en proceso
+5. Como administrador quiero generar un resumen de los reportes recibidos para identificar los problemas más frecuentes y tomar decisiones
